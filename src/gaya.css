@@ -784,7 +784,8 @@ h1 {
 
 .layar-mulai-logo {
   position: absolute;
-  top: 0;
+  top: -12px;
+  /* Disesuaikan agar posisinya pas menampung tambahan "Media Pembelajaran" di atas */
   left: 50%;
   transform: translateX(-50%);
   max-width: 100%;
@@ -804,7 +805,8 @@ h1 {
 /* Layer 3: Wadah Balon Teks Dialog & Tagline */
 .layar-mulai-balon-wrap {
   position: absolute;
-  top: 332px;
+  /* Memindahkan banner "Untuk Siswa Disabilitas Autis" ke paling bawah */
+  bottom: 24px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -845,41 +847,42 @@ h1 {
 /* Layer 4: Tombol Play Interaktif */
 .layar-mulai-tombol {
   position: absolute;
-  inset: 0;
+  top: 488px; /* Posisi di antara teks atas dan balon bawah */
+  left: 50%;
+  transform: translateX(-50%);
   display: flex;
   align-items: center;
   justify-content: center;
-  min-width: 180px;
-  min-height: 180px;
+  width: 390px; /* Sesuaikan ukuran gambar aslinya */
+  height: 390px;
   padding: 0;
   border: none;
   background: transparent;
   cursor: pointer;
   z-index: 4;
-  clip-path: circle(190px at 50% 77%);
-  transform-origin: 50% 77%;
   transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
   touch-action: manipulation;
 }
 
 .layar-mulai-tombol-img {
-  max-width: 100%;
-  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 @media (hover: hover) {
   .layar-mulai-tombol:hover {
-    transform: scale(1.06);
+    transform: translateX(-50%) scale(1.06);
   }
 }
 
 .layar-mulai-tombol:active {
-  transform: scale(0.95);
+  transform: translateX(-50%) scale(0.95);
 }
 
 .layar-mulai-tombol-fallback {
   position: absolute;
-  bottom: 96px;
+  bottom: 220px;
   left: 50%;
   margin-left: -120px;
   z-index: 4;

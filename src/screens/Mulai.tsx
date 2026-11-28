@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { TEKS } from '../data/teks'
+
 
 const BASE_MULAI = `${import.meta.env.BASE_URL}assets/img/mulai/`
 const FALLBACK_LATAR = `${import.meta.env.BASE_URL}assets/img/splash/latar-sekolah.webp`
@@ -72,7 +72,7 @@ export function Mulai({ onPlay, onMulai }: { onPlay: () => void; onMulai?: () =>
           <img
             className="layar-mulai-item layar-mulai-balon"
             src={`${BASE_MULAI}balon-teks.webp`}
-            alt={TEKS.tagline}
+            alt="" /* Dikosongkan karena murni grafis dekoratif dan tulisan sudah menyatu dengan latar */
             onError={(e) => {
               e.currentTarget.style.display = 'none'
               tandaiGagal('balon')
@@ -80,7 +80,7 @@ export function Mulai({ onPlay, onMulai }: { onPlay: () => void; onMulai?: () =>
           />
         ) : (
           <div className="layar-mulai-balon-fallback">
-            <p className="layar-mulai-tagline">{TEKS.tagline}</p>
+            <p className="layar-mulai-tagline">Untuk Siswa Disabilitas Autis</p>
           </div>
         )}
       </div>
