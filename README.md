@@ -133,7 +133,7 @@ Hasil kompilasi siap deploy akan tersimpan di dalam folder `dist/`.
 ## 📌 Catatan Operasional
 
 * **Kebijakan Autoplay Browser:** Musik latar (*backsound*) dan mode layar penuh diaktifkan secara otomatis tepat setelah pengguna menekan tombol **Play** pada layar pembuka (*Mulai*) untuk mematuhi kebijakan keamanan audio pada browser modern (Chrome & Safari).
-* **Penyimpanan Data Lokal:** Skor bintang disimpan secara mandiri di masing-masing browser perangkat. Gunakan menu **Panduan Pendamping $\rightarrow$ Reset Bintang** untuk mengulang progres dari awal.
+* **Penyimpanan Data Lokal:** Skor bintang disimpan secara mandiri di masing-masing browser perangkat. Gunakan menu **Panduan Pendamping $\\rightarrow$ Reset Bintang** untuk mengulang progres dari awal.
 
 ---
 
@@ -141,4 +141,10 @@ Hasil kompilasi siap deploy akan tersimpan di dalam folder `dist/`.
 
 Dikembangkan oleh **Mohammed | Mohef Tech**
 
-GitHub: [@mohef-tech](https://www.google.com/search?q=https://github.com/mohef-tech)
+GitHub: [@mohef-tech](https://github.com/mohef-tech)
+
+---
+
+## Butuh Aplikasi Edukasi Serupa?
+
+PeerNorm adalah proyek edukasi yang dikembangkan Mohef Tech. Butuh aplikasi web edukasi atau interaktif serupa untuk sekolah, komunitas, atau program Anda? Konsultasikan lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
